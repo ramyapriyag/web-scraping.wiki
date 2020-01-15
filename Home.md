@@ -25,8 +25,14 @@ In this example, I am using Chrome and hence the it can downloaded from: [Web dr
 
  ### How to extract web elements?
 1. The most challenging and fun part. It is challenging based on the website you choose. 
-3. The most important task is to identify the html elements of your interest and create an [Xpath expression](https://www.w3schools.com/xml/xml_xpath.asp)
+3. The most important task is to identify the page html elements and create an [Xpath expression](https://www.w3schools.com/xml/xml_xpath.asp)
 
-In this example I chose medium website. 
+In this example I would like to scrape medium website and below are the steps that I would like to automate:
+* Open medium website
+* Navigate to "Data Science" menu item
+* List all articles posted today
+* Scrape the first and second posts
+
+> The key thing to remember is to identify html elements of our steps and write the script to automate
 
 
