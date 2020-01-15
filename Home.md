@@ -33,6 +33,8 @@ In this example I would like to scrape medium website and below are the steps th
 * List all articles posted today
 * Scrape the first and second posts
 
-> The key thing to remember is to identify html elements of our steps and write the script to automate
+Let's extract the html elements
+
+1. Open medium website: Here we need the url of medium website: 
 
 
